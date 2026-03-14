@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: arthas-agent-util
+
+agentscope:
+  enabled: true
+  model:
+    provider: openai
+    model-name: qwen3.5-plus
+    api-key: ${DASHSCOPE_API_KEY}
+    base-url: "https://coding.dashscope.aliyuncs.com/v1"
+    stream: true
+  capability:
+    skill:
+      enabled: true
+      default-enabled-skills: ['/skills/arthas']
+    mcp:
+      enabled: true
+      server-url: "http://localhost:8563/mcp"
